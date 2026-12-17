@@ -1,0 +1,129 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-17 13:46:46,586 [    INFO] Validating 94 files
+2026-12-17 13:46:58,983 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:46:59,165 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:46:59,609 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:46:59,818 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:47:00,174 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:47:00,193 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:47:00,578 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:47:01,588 [    INFO] [1/94] sub-697302/sub-697302_ses-1309845146_probe-3_ecephys.nwb: 2 issues
+2026-12-17 13:47:01,662 [    INFO] [2/94] sub-697302/sub-697302_ses-1309845146_probe-2_ecephys.nwb: 2 issues
+2026-12-17 13:47:02,109 [    INFO] [3/94] sub-697302/sub-697302_ses-1309845146_probe-0_ecephys.nwb: 2 issues
+2026-12-17 13:47:02,556 [    INFO] [4/94] sub-697302/sub-697302_ses-1309845146_probe-5_ecephys.nwb: 2 issues
+2026-12-17 13:47:02,694 [    INFO] [5/94] sub-697302/sub-697302_ses-1309845146_probe-4_ecephys.nwb: 2 issues
+2026-12-17 13:47:02,831 [    INFO] [6/94] sub-697302/sub-697302_ses-1309845146_probe-1_ecephys.nwb: 2 issues
+2026-12-17 13:47:03,238 [    INFO] [7/94] sub-688546/sub-688546_ses-1295360519_probe-2_ecephys.nwb: 2 issues
+2026-12-17 13:47:06,451 [    INFO] [8/94] sub-688546/sub-688546_ses-1295360519_probe-4_ecephys.nwb: 2 issues
+2026-12-17 13:47:06,767 [    INFO] [9/94] sub-688546/sub-688546_ses-1295360519_probe-1_ecephys.nwb: 2 issues
+2026-12-17 13:47:07,386 [    INFO] [10/94] sub-688546/sub-688546_ses-1295360519_probe-0_ecephys.nwb: 2 issues
+2026-12-17 13:47:07,603 [    INFO] [11/94] sub-688546/sub-688546_ses-1295360519_probe-5_ecephys.nwb: 2 issues
+2026-12-17 13:47:07,771 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:47:08,103 [    INFO] [12/94] sub-688546/sub-688546_ses-1295360519_probe-3_ecephys.nwb: 2 issues
+2026-12-17 13:47:08,667 [    INFO] [13/94] sub-698259/sub-698259_ses-1314229564_probe-2_ecephys.nwb: 2 issues
+2026-12-17 13:47:43,204 [    INFO] [14/94] sub-697302/sub-697302_ses-1309845146_ogen.nwb: 4 issues
+2026-12-17 13:47:48,596 [    INFO] [15/94] sub-698259/sub-698259_ses-1314229564_probe-3_ecephys.nwb: 2 issues
+2026-12-17 13:47:48,783 [    INFO] [16/94] sub-685263/sub-685263_ses-1292234897_probe-0_ecephys.nwb: 2 issues
+2026-12-17 13:47:48,893 [    INFO] [17/94] sub-698259/sub-698259_ses-1314229564_probe-1_ecephys.nwb: 2 issues
+2026-12-17 13:47:48,979 [    INFO] [18/94] sub-698259/sub-698259_ses-1314229564_probe-4_ecephys.nwb: 2 issues
+2026-12-17 13:47:49,099 [    INFO] [19/94] sub-698259/sub-698259_ses-1314229564_probe-0_ecephys.nwb: 2 issues
+2026-12-17 13:47:51,483 [    INFO] [20/94] sub-688546/sub-688546_ses-1295360519_ogen.nwb: 4 issues
+2026-12-17 13:47:55,363 [    INFO] [21/94] sub-685263/sub-685263_ses-1292234897_probe-1_ecephys.nwb: 2 issues
+2026-12-17 13:47:55,396 [    INFO] [22/94] sub-685263/sub-685263_ses-1292234897_probe-4_ecephys.nwb: 2 issues
+2026-12-17 13:48:19,427 [    INFO] [23/94] sub-685263/sub-685263_ses-1292234897_ogen.nwb: 4 issues
+2026-12-17 13:49:38,632 [    INFO] [24/94] sub-698259/sub-698259_ses-1314229564_ogen.nwb: 4 issues
+2026-12-17 13:49:44,421 [    INFO] [25/94] sub-685263/sub-685263_ses-1292234897_probe-3_ecephys.nwb: 2 issues
+2026-12-17 13:49:44,614 [    INFO] [26/94] sub-685263/sub-685263_ses-1292234897_probe-2_ecephys.nwb: 2 issues
+2026-12-17 13:49:44,760 [    INFO] [27/94] sub-692360/sub-692360_ses-1301730660_probe-4_ecephys.nwb: 2 issues
+2026-12-17 13:49:45,049 [    INFO] [28/94] sub-692360/sub-692360_ses-1301730660_probe-2_ecephys.nwb: 2 issues
+2026-12-17 13:49:45,120 [    INFO] [29/94] sub-685263/sub-685263_ses-1292234897_probe-5_ecephys.nwb: 2 issues
+2026-12-17 13:49:45,479 [    INFO] [30/94] sub-692360/sub-692360_ses-1301730660_probe-0_ecephys.nwb: 2 issues
+2026-12-17 13:49:45,684 [    INFO] [31/94] sub-692360/sub-692360_ses-1301730660_probe-1_ecephys.nwb: 2 issues
+2026-12-17 13:49:46,081 [    INFO] [32/94] sub-692360/sub-692360_ses-1301730660_probe-5_ecephys.nwb: 2 issues
+2026-12-17 13:49:49,563 [    INFO] [33/94] sub-692360/sub-692360_ses-1301730660_probe-3_ecephys.nwb: 2 issues
+2026-12-17 13:49:50,452 [    INFO] [34/94] sub-692991/sub-692991_ses-1308221984_probe-5_ecephys.nwb: 2 issues
+2026-12-17 13:49:51,188 [    INFO] [35/94] sub-692991/sub-692991_ses-1308221984_probe-1_ecephys.nwb: 2 issues
+2026-12-17 13:49:51,193 [    INFO] [36/94] sub-692991/sub-692991_ses-1308221984_probe-2_ecephys.nwb: 2 issues
+2026-12-17 13:49:51,212 [    INFO] [37/94] sub-692991/sub-692991_ses-1308221984_probe-4_ecephys.nwb: 2 issues
+2026-12-17 13:49:51,559 [    INFO] [38/94] sub-692991/sub-692991_ses-1308221984_probe-3_ecephys.nwb: 2 issues
+2026-12-17 13:49:54,284 [    INFO] [39/94] sub-692991/sub-692991_ses-1308221984_probe-0_ecephys.nwb: 2 issues
+2026-12-17 13:49:54,789 [    INFO] [40/94] sub-682745/sub-682745_ses-1290822286_probe-0_ecephys.nwb: 2 issues
+2026-12-17 13:50:13,675 [    INFO] [41/94] sub-692991/sub-692991_ses-1308221984_ogen.nwb: 4 issues
+2026-12-17 13:50:37,282 [    INFO] [42/94] sub-692360/sub-692360_ses-1301730660_ogen.nwb: 4 issues
+2026-12-17 13:50:42,986 [    INFO] [43/94] sub-682745/sub-682745_ses-1290822286_probe-4_ecephys.nwb: 2 issues
+2026-12-17 13:50:42,993 [    INFO] [44/94] sub-682745/sub-682745_ses-1290822286_probe-5_ecephys.nwb: 2 issues
+2026-12-17 13:50:43,473 [    INFO] [45/94] sub-682745/sub-682745_ses-1290822286_probe-1_ecephys.nwb: 2 issues
+2026-12-17 13:50:43,531 [    INFO] [46/94] sub-692990/sub-692990_ses-1310924284_probe-5_ecephys.nwb: 2 issues
+2026-12-17 13:50:43,744 [    INFO] [47/94] sub-682745/sub-682745_ses-1290822286_probe-2_ecephys.nwb: 2 issues
+2026-12-17 13:50:44,000 [    INFO] [48/94] sub-692990/sub-692990_ses-1310924284_probe-2_ecephys.nwb: 2 issues
+2026-12-17 13:50:44,238 [    INFO] [49/94] sub-682745/sub-682745_ses-1290822286_probe-3_ecephys.nwb: 2 issues
+2026-12-17 13:50:47,262 [    INFO] [50/94] sub-692990/sub-692990_ses-1310924284_probe-3_ecephys.nwb: 2 issues
+2026-12-17 13:50:47,946 [    INFO] [51/94] sub-692990/sub-692990_ses-1310924284_probe-0_ecephys.nwb: 2 issues
+2026-12-17 13:51:22,126 [    INFO] [52/94] sub-682745/sub-682745_ses-1290822286_ogen.nwb: 4 issues
+2026-12-17 13:51:27,810 [    INFO] [53/94] sub-699241/sub-699241_ses-1318772854_probe-4_ecephys.nwb: 2 issues
+2026-12-17 13:51:28,114 [    INFO] [54/94] sub-692990/sub-692990_ses-1310924284_probe-1_ecephys.nwb: 2 issues
+2026-12-17 13:51:28,498 [    INFO] [55/94] sub-699241/sub-699241_ses-1318772854_probe-3_ecephys.nwb: 2 issues
+2026-12-17 13:51:28,536 [    INFO] [56/94] sub-699241/sub-699241_ses-1318772854_probe-2_ecephys.nwb: 2 issues
+2026-12-17 13:51:28,668 [    INFO] [57/94] sub-699241/sub-699241_ses-1318772854_probe-0_ecephys.nwb: 2 issues
+2026-12-17 13:51:28,696 [    INFO] [58/94] sub-692990/sub-692990_ses-1310924284_probe-4_ecephys.nwb: 2 issues
+2026-12-17 13:51:29,010 [    INFO] [59/94] sub-699241/sub-699241_ses-1318772854_probe-1_ecephys.nwb: 2 issues
+2026-12-17 13:52:03,516 [    INFO] [60/94] sub-692990/sub-692990_ses-1310924284_ogen.nwb: 4 issues
+2026-12-17 13:52:08,527 [    INFO] [61/94] sub-691524/sub-691524_ses-1298257492_probe-3_ecephys.nwb: 2 issues
+2026-12-17 13:52:09,076 [    INFO] [62/94] sub-691524/sub-691524_ses-1298257492_probe-1_ecephys.nwb: 2 issues
+2026-12-17 13:52:09,196 [    INFO] [63/94] sub-691524/sub-691524_ses-1298257492_probe-2_ecephys.nwb: 2 issues
+2026-12-17 13:52:09,319 [    INFO] [64/94] sub-691524/sub-691524_ses-1298257492_probe-4_ecephys.nwb: 2 issues
+2026-12-17 13:52:09,356 [    INFO] [65/94] sub-691524/sub-691524_ses-1298257492_probe-5_ecephys.nwb: 2 issues
+2026-12-17 13:52:09,490 [    INFO] [66/94] sub-691524/sub-691524_ses-1298257492_probe-0_ecephys.nwb: 2 issues
+2026-12-17 13:52:12,235 [    INFO] [67/94] sub-699241/sub-699241_ses-1318772854_ogen.nwb: 4 issues
+2026-12-17 13:52:12,589 [    INFO] [68/94] sub-681446/sub-681446_ses-1290510496_probe-2_ecephys.nwb: 2 issues
+2026-12-17 13:52:17,804 [    INFO] [69/94] sub-681446/sub-681446_ses-1290510496_probe-4_ecephys.nwb: 2 issues
+2026-12-17 13:52:17,842 [    INFO] [70/94] sub-681446/sub-681446_ses-1290510496_probe-1_ecephys.nwb: 2 issues
+2026-12-17 13:52:18,023 [    INFO] [71/94] sub-681446/sub-681446_ses-1290510496_probe-0_ecephys.nwb: 2 issues
+2026-12-17 13:52:18,136 [    INFO] [72/94] sub-697303/sub-697303_ses-1309536438_probe-5_ecephys.nwb: 2 issues
+2026-12-17 13:52:18,205 [    INFO] [73/94] sub-681446/sub-681446_ses-1290510496_probe-3_ecephys.nwb: 2 issues
+2026-12-17 13:52:34,515 [    INFO] [74/94] sub-691524/sub-691524_ses-1298257492_ogen.nwb: 4 issues
+2026-12-17 13:52:39,763 [    INFO] [75/94] sub-697303/sub-697303_ses-1309536438_probe-4_ecephys.nwb: 2 issues
+2026-12-17 13:52:39,796 [    INFO] [76/94] sub-697303/sub-697303_ses-1309536438_probe-1_ecephys.nwb: 2 issues
+2026-12-17 13:52:40,048 [    INFO] [77/94] sub-697303/sub-697303_ses-1309536438_probe-0_ecephys.nwb: 2 issues
+2026-12-17 13:52:40,048 [    INFO] [78/94] sub-697303/sub-697303_ses-1309536438_probe-2_ecephys.nwb: 2 issues
+2026-12-17 13:52:40,229 [    INFO] [79/94] sub-697303/sub-697303_ses-1309536438_probe-3_ecephys.nwb: 2 issues
+2026-12-17 13:52:41,513 [    INFO] [80/94] sub-681446/sub-681446_ses-1290510496_ogen.nwb: 4 issues
+2026-12-17 13:52:46,780 [    INFO] [81/94] sub-699846/sub-699846_ses-1314466742_probe-2_ecephys.nwb: 2 issues
+2026-12-17 13:52:47,286 [    INFO] [82/94] sub-699846/sub-699846_ses-1314466742_probe-0_ecephys.nwb: 2 issues
+2026-12-17 13:52:47,307 [    INFO] [83/94] sub-699846/sub-699846_ses-1314466742_probe-5_ecephys.nwb: 2 issues
+2026-12-17 13:52:47,587 [    INFO] [84/94] sub-699846/sub-699846_ses-1314466742_probe-3_ecephys.nwb: 2 issues
+2026-12-17 13:52:47,740 [    INFO] [85/94] sub-699846/sub-699846_ses-1314466742_probe-4_ecephys.nwb: 2 issues
+2026-12-17 13:52:48,002 [    INFO] [86/94] sub-699846/sub-699846_ses-1314466742_probe-1_ecephys.nwb: 2 issues
+2026-12-17 13:52:50,846 [    INFO] [87/94] sub-692984/sub-692984_ses-1303229472_probe-1_ecephys.nwb: 2 issues
+2026-12-17 13:53:28,472 [    INFO] [88/94] sub-697303/sub-697303_ses-1309536438_ogen.nwb: 4 issues
+2026-12-17 13:53:29,822 [    INFO] [89/94] sub-699846/sub-699846_ses-1314466742_ogen.nwb: 4 issues
+2026-12-17 13:53:32,360 [    INFO] [90/94] sub-692984/sub-692984_ses-1303229472_probe-2_ecephys.nwb: 2 issues
+2026-12-17 13:53:34,342 [    INFO] [91/94] sub-692984/sub-692984_ses-1303229472_probe-3_ecephys.nwb: 2 issues
+2026-12-17 13:53:34,473 [    INFO] [92/94] sub-692984/sub-692984_ses-1303229472_probe-0_ecephys.nwb: 2 issues
+2026-12-17 13:53:34,904 [    INFO] [93/94] sub-692984/sub-692984_ses-1303229472_probe-4_ecephys.nwb: 2 issues
+2026-12-17 13:54:16,370 [    INFO] [94/94] sub-692984/sub-692984_ses-1303229472_ogen.nwb: 4 issues
+2026-12-17 13:54:18,529 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 310
+By severity:
+  ERROR: 28
+  WARNING: 188
+  INFO: 94
+By validator:
+  nwbinspector: 202
+  dandi: 94
+  pynwb: 14
+By standard:
+  N/A: 202
+  DANDI-LAYOUT: 94
+  NWB: 14
+2026-12-17 13:54:18,530 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.46.44Z-3848.log
+2026-12-17 13:54:19,381 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.54.19Z-26161.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
